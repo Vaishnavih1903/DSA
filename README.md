@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Vaishnavih1903/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Vaishnavih1903/DSA/tree/master/0120-triangle) |
 | [0134-gas-station](https://github.com/Vaishnavih1903/DSA/tree/master/0134-gas-station) |
+| [0152-maximum-product-subarray](https://github.com/Vaishnavih1903/DSA/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/Vaishnavih1903/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Vaishnavih1903/DSA/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/Vaishnavih1903/DSA/tree/master/0221-maximal-square) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Vaishnavih1903/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vaishnavih1903/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Vaishnavih1903/DSA/tree/master/0120-triangle) |
+| [0152-maximum-product-subarray](https://github.com/Vaishnavih1903/DSA/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/Vaishnavih1903/DSA/tree/master/0221-maximal-square) |
 | [0322-coin-change](https://github.com/Vaishnavih1903/DSA/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/Vaishnavih1903/DSA/tree/master/0410-split-array-largest-sum) |
