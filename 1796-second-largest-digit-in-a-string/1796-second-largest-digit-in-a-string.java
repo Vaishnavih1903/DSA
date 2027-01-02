@@ -1,17 +1,24 @@
 class Solution {
     public int secondHighest(String s) {
-        List<Integer>list=new ArrayList<>();
+        int first=-1;
+        int second=-1;
+     
         for(char ch:s.toCharArray()){
             if(Character.isDigit(ch)){
-                if(!list.contains(ch-'0')){
-                    list.add(ch-'0');
+                if(first<(ch-'0')){
+                     second=first;
+                    first=ch-'0';
+                   
+                }
+
+                if((ch-'0')>second && (ch-'0')!=first){
+                    second=ch-'0';
                 }
             }
         }
-        Collections.sort(list);
-        if(list.size()<=1){
-            return -1;
-        }
-        return list.get(list.size()-2);
+        
+        
+        
+       return second;
     }
 }
