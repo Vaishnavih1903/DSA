@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Vaishnavih1903/DSA/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/Vaishnavih1903/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Vaishnavih1903/DSA/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/Vaishnavih1903/DSA/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/Vaishnavih1903/DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Vaishnavih1903/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Vaishnavih1903/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Vaishnavih1903/DSA/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Vaishnavih1903/DSA/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/Vaishnavih1903/DSA/tree/master/0221-maximal-square) |
+| [0279-perfect-squares](https://github.com/Vaishnavih1903/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Vaishnavih1903/DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/Vaishnavih1903/DSA/tree/master/0377-combination-sum-iv) |
 | [0410-split-array-largest-sum](https://github.com/Vaishnavih1903/DSA/tree/master/0410-split-array-largest-sum) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Vaishnavih1903/DSA/tree/master/0200-number-of-islands) |
+| [0279-perfect-squares](https://github.com/Vaishnavih1903/DSA/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/Vaishnavih1903/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Vaishnavih1903/DSA/tree/master/0322-coin-change) |
 | [1254-number-of-closed-islands](https://github.com/Vaishnavih1903/DSA/tree/master/1254-number-of-closed-islands) |
@@ -492,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Vaishnavih1903/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Vaishnavih1903/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Vaishnavih1903/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/Vaishnavih1903/DSA/tree/master/0474-ones-and-zeroes) |
@@ -524,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Vaishnavih1903/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Vaishnavih1903/DSA/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Vaishnavih1903/DSA/tree/master/0518-coin-change-ii) |
 ## Quickselect
