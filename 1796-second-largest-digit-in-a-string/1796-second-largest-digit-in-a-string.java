@@ -5,14 +5,15 @@ class Solution {
      
         for(char ch:s.toCharArray()){
             if(Character.isDigit(ch)){
-                if(first<(ch-'0')){
+                int num=ch-'0';
+                if(first<num){
                      second=first;
-                    first=ch-'0';
+                     first=num;
                    
                 }
 
-                if((ch-'0')>second && (ch-'0')!=first){
-                    second=ch-'0';
+                if(num>second && num!=first){
+                    second=num;
                 }
             }
         }
